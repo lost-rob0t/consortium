@@ -1,6 +1,16 @@
 #+title: Consortium
 #+description: Prolog-RLM-backed orchestration for independent model workers, durable reasoning artifacts, and gated ADARD/RAGE execution.
 
+* Canonical repository moved
+
+Development continues on Forgejo: https://git.starintel.actor/starintel-labs/consortium
+
+This GitHub repository is archived and read-only. Clone from Forgejo:
+
+#+begin_src shell
+git clone ssh://forgejo@git.starintel.actor/starintel-labs/consortium.git
+#+end_src
+
 * Consortium
 
 Consortium is a control plane for agentic work where multiple language-model workers operate with fresh context while durable state lives outside any one model conversation.
